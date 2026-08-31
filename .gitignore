@@ -1,2 +1,5 @@
 .DS_Store
 **/.DS_Store
+
+# Private local manuscript workspace (do not push)
+/manuscript/
