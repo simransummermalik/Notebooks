@@ -1,0 +1,25 @@
+Matplotlib is building the font cache; this may take a moment.
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+/Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/lib/pathview.py:240: UserWarning: Download of hsa99999.xml failed: Offline mode and no cached copy of https://rest.kegg.jp/get/hsa99999/kgml
+  status = download_kegg(numeric_id, species=code, kegg_dir=kegg_dir,
+       52.23 real        33.89 user         4.90 sys
+          1345732608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              296754  page reclaims
+                2907  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4452  voluntary context switches
+              112770  involuntary context switches
+        132110343347  instructions retired
+         37445094100  cycles elapsed
+          1346258768  peak memory footprint

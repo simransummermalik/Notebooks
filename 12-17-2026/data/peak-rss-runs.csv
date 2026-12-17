@@ -1,0 +1,10 @@
+implementation,version,script,run,max_rss_bytes,max_rss_mib,elapsed_seconds,check_result
+R Pathview,1.52.0,scripts/run_r_pathview_comparison.R,1,957235200,912.9,6.85,"10 passed, 1 known R11 difference"
+R Pathview,1.52.0,scripts/run_r_pathview_comparison.R,2,958971904,914.5,7.05,"10 passed, 1 known R11 difference"
+R Pathview,1.52.0,scripts/run_r_pathview_comparison.R,3,958136320,913.8,6.81,"10 passed, 1 known R11 difference"
+Pathview Plus,3.1.0,scripts/run_python_v3_comparison.py,1,1345732608,1283.4,52.23,"16 passed"
+Pathview Plus,3.1.0,scripts/run_python_v3_comparison.py,2,1444790272,1377.9,21.12,"16 passed"
+Pathview Plus,3.1.0,scripts/run_python_v3_comparison.py,3,1408860160,1343.6,21.71,"16 passed"
+R SBGNview,1.26.0,scripts/run_sbgnview_comparison.R,1,1804009472,1720.4,16.31,"PASS"
+R SBGNview,1.26.0,scripts/run_sbgnview_comparison.R,2,1778581504,1696.2,17.25,"PASS"
+R SBGNview,1.26.0,scripts/run_sbgnview_comparison.R,3,1743798272,1663.0,18.29,"PASS"

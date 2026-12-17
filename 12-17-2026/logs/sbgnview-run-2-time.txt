@@ -1,0 +1,123 @@
+
+##############################################################################
+Pathview is an open source software package distributed under GNU General
+Public License version 3 (GPLv3). Details of GPLv3 is available at
+http://www.gnu.org/licenses/gpl-3.0.html. Particullary, users are required to
+formally cite the original Pathview paper (not just mention it) in publications
+or products. For details, do citation("pathview") within R.
+
+The pathview downloads and uses KEGG data. Non-academic uses may require a KEGG
+license agreement (details at http://www.kegg.jp/kegg/legal.html).
+##############################################################################
+##############################################################################
+SBGNview is an open source software package distributed under GNU General
+Public License version 3 (GPLv3). Details of GPLv3 is available at
+http://www.gnu.org/licenses/gpl-3.0.html.
+
+Users are required to formally cite the SBGNview paper and Pathview paper (not
+just mention them) in publications or products. For details, do
+'citation("SBGNview"); citation("Pathview")' within R.
+##############################################################################
+
+
+Processing pathway: P00001.new.layout.sbgn
+
+P00001.new.layout.sbgn looks like a local file. Using it directly.
+ 
+Using user defined pathway SBGN-ML file!!
+
+reading SBGN-ML file for arcs info: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/tests/fixtures/P00001.new.layout.sbgn
+Rendering SBGN graph
+checking graph size and create margin for color panel
+parsing ports
+parsing glyphs
+
+Map language is process description
+
+parsing arcs
+using spline arcs
+plotting color panel
+SBGNview object generated
+
+
+Processing pathway: P00001.namespaced.sbgn
+
+P00001.namespaced.sbgn looks like a local file. Using it directly.
+ 
+Using user defined pathway SBGN-ML file!!
+
+reading SBGN-ML file for arcs info: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/tests/fixtures/P00001.namespaced.sbgn
+Rendering SBGN graph
+checking graph size and create margin for color panel
+parsing ports
+parsing glyphs
+
+Map language is process description
+
+parsing arcs
+using spline arcs
+plotting color panel
+SBGNview object generated
+
+
+Processing pathway: ports_pd.sbgn
+
+ports_pd.sbgn looks like a local file. Using it directly.
+ 
+Using user defined pathway SBGN-ML file!!
+
+reading SBGN-ML file for arcs info: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/tests/fixtures/ports_pd.sbgn
+Rendering SBGN graph
+checking graph size and create margin for color panel
+parsing ports
+parsing glyphs
+
+Map language is process description
+
+parsing arcs
+plotting color panel
+SBGNview object generated
+
+
+Processing pathway: P00001.new.layout.sbgn
+
+P00001.new.layout.sbgn looks like a local file. Using it directly.
+ 
+Using user defined pathway SBGN-ML file!!
+
+Changing data IDs
+Finished changing data IDs
+reading SBGN-ML file for arcs info: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/tests/fixtures/P00001.new.layout.sbgn
+Rendering SBGN graph
+checking graph size and create margin for color panel
+parsing ports
+parsing glyphs
+
+Map language is process description
+
+parsing arcs
+using spline arcs
+plotting color panel
+SBGNview object generated
+Image files written: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/sbgnview/r-namespace-bare_P00001.new.layout.sbgn
+Image files written: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/sbgnview/r-namespace-namespaced_P00001.namespaced.sbgn
+Image files written: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/sbgnview/r-structural_ports_pd.sbgn
+Image files written: /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/sbgnview/r-two-state_P00001.new.layout.sbgn
+       17.25 real        15.96 user         0.80 sys
+          1778581504  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              130221  page reclaims
+                1492  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 907  voluntary context switches
+               13594  involuntary context switches
+         83744690865  instructions retired
+         34527454498  cycles elapsed
+          1782761392  peak memory footprint

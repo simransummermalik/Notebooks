@@ -1,0 +1,41 @@
+
+##############################################################################
+Pathview is an open source software package distributed under GNU General
+Public License version 3 (GPLv3). Details of GPLv3 is available at
+http://www.gnu.org/licenses/gpl-3.0.html. Particullary, users are required to
+formally cite the original Pathview paper (not just mention it) in publications
+or products. For details, do citation("pathview") within R.
+
+The pathview downloads and uses KEGG data. Non-academic uses may require a KEGG
+license agreement (details at http://www.kegg.jp/kegg/legal.html).
+##############################################################################
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa04110.r-one-state.png
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa04110.r-half-half.multi.png
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa04110.r-shared-control-treatment.multi.png
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa04110.r-three-state.multi.png
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa04110.r-graph.multi.pdf
+Info: Working in directory /Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/results/r-pathview
+Info: Writing image file hsa00020.r-gene-compound.multi.png
+        6.85 real         6.47 user         0.31 sys
+           957235200  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               76288  page reclaims
+                  49  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  13  voluntary context switches
+                2054  involuntary context switches
+         45695252267  instructions retired
+         14152884253  cycles elapsed
+           874104152  peak memory footprint

@@ -1,0 +1,3 @@
+Repository: https://github.com/raw-lab/pathview-plus
+Commit: d4d45decec56e1ebec15cf04ae62ff944851780e
+This dated folder contains a source snapshot; the original Git checkout is retained in 08-11-2026/sources/pathview-plus.

@@ -1,0 +1,24 @@
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+/Users/summermalik/Documents/GitHub/Notebooks/08-11-2026/sources/pathview-plus/lib/pathview.py:240: UserWarning: Download of hsa99999.xml failed: Offline mode and no cached copy of https://rest.kegg.jp/get/hsa99999/kgml
+  status = download_kegg(numeric_id, species=code, kegg_dir=kegg_dir,
+       21.12 real        18.61 user         3.50 sys
+          1444790272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              266009  page reclaims
+                 774  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 550  voluntary context switches
+               51321  involuntary context switches
+        125847079282  instructions retired
+         34013995298  cycles elapsed
+          1395263360  peak memory footprint
